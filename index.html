@@ -47,9 +47,112 @@
               I am rebuilding my foundational skills of HTML and CSS to become a
               strong developer again.
             </p>
+            <div class="hero-actions">
+              <a class="btn" href="#contact">Get in touch</a>
+              <a class="btn btn-ghost" href="#skills">See my skills</a>
+            </div>
+
+            <ul class="quick-facts" aria-label="Quick facts">
+              <li><strong>Location</strong>Massachusetts</li>
+              <li><strong>Focus</strong>HTML, CSS, then JavaScript</li>
+              <li><strong>Goal</strong>Solid foundations</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title">About</h2>
+
+          <div class="card">
+            <p>
+              This is a simple profile page designed to practice semantic HTML,
+              typography, spacing, and basic responsive layout. Rebuild it a few
+              times until I can do it without help.
+            </p>
+            <p>
+              Practice goal: make the spacing feel intentional, keep
+              contentreadable, and ensure it looks good on both mobile and
+              desktop.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <h2 class="section-title">Skills</h2>
+          <div class="grid-3">
+            <article class="card">
+              <h3 class="card-title">HTML</h3>
+              <ul>
+                <li>Semantic structure</li>
+                <li>Accessible markup</li>
+                <li>Clean, readable hierarchy</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3 class="card-title">CSS</h3>
+              <ul>
+                <li>Grid layouts</li>
+                <li>Forms + focus states</li>
+                <li>CSS variables</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2 class="section-title">Contact</h2>
+          <div class="card">
+            <p class="muted">(No JavaScript yet - layout practice only)</p>
+
+            <form class="form" action="#" method="post">
+              <div class="form-row">
+                <label for="name">Name</label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  placeholder="Your name"
+                />
+              </div>
+              <div class="form-row">
+                <label for="email">Email</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                />
+              </div>
+              <div class="form-row">
+                <label for="message">Message</label>
+                <textarea
+                  name="message"
+                  id="message"
+                  rows="5"
+                  placeholder="Write a short message..."
+                >
+                </textarea>
+              </div>
+
+              <button class="btn" type="submit">Send (static)</button>
+            </form>
           </div>
         </div>
       </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span class="mono">2026</span> Ben - HTML/CSS practice.</p>
+        <p class="muted">Built with semantic HTML + clean CSS.</p>
+      </div>
+    </footer>
   </body>
 </html>
